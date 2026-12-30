@@ -32,7 +32,7 @@ Start with a small coastal cargo boat. Trade across oceans and sail into the age
 
 [![An inventory bar moves through maritime, market, teahouse and retro icons in Godot](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker)
 
-**[Pixel UI for Godot 4 and RPG Maker](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker)** · 100 icons, seven window skins, four hotbars and a Godot theme. Use them in commercial games, no credit needed. Please do not pass the files on as assets.
+**[Pixel UI for Godot 4 and RPG Maker](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker)** · 100 icons, seven window skins, four hotbars and a Godot theme. The free samples are under CC BY 4.0: use, change and share them, also commercially, with credit.
 
 **[Age of Sail trade data](https://github.com/DLAte-1201/age-of-sail-trade-data)** · What ships carried between historical ports, 1500 to 1829, as CSV, JSON and GeoJSON, with sources.
 
